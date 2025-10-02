@@ -4,3 +4,7 @@
 html {
   font-family: "GeistMono", monospace;
 }
+
+.debug {
+  border: 2px solid red;
+}
