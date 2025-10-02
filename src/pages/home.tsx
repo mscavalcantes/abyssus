@@ -3,7 +3,7 @@ import { Link } from "react-router";
 
 export function Home() {
   return (
-    <div className="flex min-h-screen flex-col items-center justify-center gap-8 bg-black pt-8 pb-44 text-white">
+    <div className="flex min-h-screen flex-col items-center justify-center gap-8 bg-black pt-8 pb-32 text-white">
       <div className="flex flex-col items-center gap-2">
         <LogoTransparent />
         <h1 className="text-4xl font-semibold">ABYSSUS</h1>
@@ -32,7 +32,7 @@ export function Home() {
       </div>
       <Link
         to="/levels"
-        className="border px-8 py-4 text-2xl font-semibold hover:bg-neutral-900"
+        className="border px-6 py-3 text-lg hover:bg-neutral-900"
       >
         começar
       </Link>
